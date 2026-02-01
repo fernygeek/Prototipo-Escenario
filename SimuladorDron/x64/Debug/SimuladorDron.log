@@ -1,0 +1,444 @@
+﻿  glad.c
+  stb_image.cpp
+  stb_image_write.cpp
+  CloudsModel.cpp
+  drawableObject.cpp
+  GUI.cpp
+  Skybox.cpp
+  Terrain.cpp
+  VolumetricClouds.cpp
+  Water.cpp
+  buffers.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/CloudsModel.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/CloudsModel.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/drawableObject.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/CloudsModel.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/drawableObject.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/CloudsModel.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/drawableObject.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/drawableObject.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/CloudsModel.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/drawableObject.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/drawableObject.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/CloudsModel.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/GUI.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/GUI.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/GUI.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/GUI.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/GUI.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/GUI.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\GUI.cpp(30,61): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/buffers.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/buffers.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/buffers.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/buffers.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Engine/buffers.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Engine/buffers.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\buffers.cpp(120,29): warning C4018: '<': no coinciden signed/unsigned
+  glError.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Skybox.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Skybox.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Skybox.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Skybox.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/Skybox.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/Skybox.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/VolumetricClouds.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/VolumetricClouds.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/VolumetricClouds.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/VolumetricClouds.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/VolumetricClouds.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/VolumetricClouds.cpp")
+  
+  ScreenSpaceShader.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.h(39,30): warning C4244: 'inicializando': conversión de 'double' a 'const int'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/Terrain.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Skybox.cpp(79,10): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Skybox.cpp(110,27): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\VolumetricClouds.cpp(32,44): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\VolumetricClouds.cpp(44,55): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.cpp(26,14): warning C4305: '=': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.cpp(27,18): warning C4305: '=': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\VolumetricClouds.cpp(114,46): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\VolumetricClouds.cpp(18,12): warning C4101: 't2': variable local sin referencia
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\VolumetricClouds.cpp(18,8): warning C4101: 't1': variable local sin referencia
+  Shader.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.cpp(121,20): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.cpp(136,41): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.cpp(164,16): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.cpp(267,37): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\CloudsModel.cpp(162,13): warning C4305: '=': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\CloudsModel.cpp(164,14): warning C4305: '=': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\CloudsModel.cpp(165,12): warning C4305: '=': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\CloudsModel.cpp(172,20): warning C4305: '=': truncamiento de 'double' a 'float'
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.h(39,30): warning C4244: 'inicializando': conversión de 'double' a 'const int'; posible pérdida de datos
+  (compilando archivo de origen "DrawableObjects/Water.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Water.cpp(96,13): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  shaderUtils.cpp
+  ShadingProgram.cpp
+  texture.cpp
+  utils.cpp
+  Window.cpp
+  imgui.cpp
+  imgui_demo.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/ScreenSpaceShader.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/ScreenSpaceShader.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/ScreenSpaceShader.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/ScreenSpaceShader.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Engine/ScreenSpaceShader.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Engine/ScreenSpaceShader.cpp")
+  
+  imgui_draw.cpp
+  imgui_impl_glfw.cpp
+  imgui_impl_opengl3.cpp
+  imgui_widgets.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\utils.cpp(13,12): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\utils.cpp(15,12): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\utils.cpp(124,9): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\utils.cpp(125,9): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\utils.cpp(126,9): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/Window.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/Window.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/Window.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "Engine/Window.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Engine/Window.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Engine/Window.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(83,11): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(84,11): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(88,16): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(89,16): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(91,10): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(92,10): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+D:\Proyecto Compu Grafica\Prototipo Escenario\Engine\Window.cpp(100,37): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+  Main.cpp
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(125,13): warning C4305:         ]
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(126,13): warning C4305:         ]
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(127,13): warning C4305:         ]
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305: '=': truncamiento de 'double' a 'T'
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         with
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         [
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:             T=float
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(128,13): warning C4305:         ]
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(132,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Include\camera.h(149,28): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\DrawableObjects\Terrain.h(39,30): warning C4244: 'inicializando': conversión de 'double' a 'const int'; posible pérdida de datos
+  (compilando archivo de origen "Main.cpp")
+  
+D:\Proyecto Compu Grafica\Prototipo Escenario\Main.cpp(85,44): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+LINK : warning LNK4098: la biblioteca predeterminada'MSVCRT' entra en conflicto con otras bibliotecas; use la biblioteca /NODEFAULTLIB:biblioteca
+  SimuladorDron.vcxproj -> D:\Proyecto Compu Grafica\Prototipo Escenario\x64\Debug\SimuladorDron.exe
